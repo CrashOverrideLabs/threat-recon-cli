@@ -1,0 +1,14 @@
+# osint.sh API Keys — copy to .osint_keys and fill in your keys
+# All keys are optional but unlock additional data sources
+
+# AbuseIPDB — IP reputation and abuse reports (free, 1k/day)
+# https://www.abuseipdb.com/register
+ABUSEIPDB_KEY=
+
+# VirusTotal — multi-engine malware/reputation scanning (free, 4/min)
+# https://www.virustotal.com/gui/join-us
+VIRUSTOTAL_KEY=
+
+# Proxycheck.io — VPN/proxy provider name detection (free, 1k/day)
+# https://proxycheck.io
+PROXYCHECK_KEY=

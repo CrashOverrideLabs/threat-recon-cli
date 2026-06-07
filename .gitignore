@@ -1,0 +1,17 @@
+# API keys — never commit
+.osint_keys
+
+# Cache
+.osint_cache/
+
+# Report output files
+reports/
+*.report.txt
+*_osint_*.txt
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+*.swp
